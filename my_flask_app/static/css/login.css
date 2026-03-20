@@ -1,0 +1,51 @@
+body {
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.login {
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    width: 500px;
+    height:350px;
+    font-size: 33px;
+    color: black;
+    background-color: rgb(220, 224, 221);
+    border-radius: 50px;
+    border: solid #c0c0f4 2px;
+    justify-content: center;
+    margin-top: 40px;
+    margin-left: 20px;
+}
+.pass {
+margin-bottom: 3px;
+}
+.submit {
+    position: relative;
+    width: 200px;
+    height: 100px;
+    font-size: 40px;
+    color: black;
+    background-color: rgb(31, 156, 114);
+    border-radius: 30px;
+    border: 1px solid black;
+    top: 450px;
+}
+.login_name {
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    font-size: 30px;
+    justify-content: center;
+    top: -20px;
+}
+.error {
+    position: relative;
+    display: flex;
+    font-size: 15px;
+    color: red;
+    margin-top: 3px;
+    width: 300px;
+}
